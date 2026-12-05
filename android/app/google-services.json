@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "551942366042",
+    "project_id": "omnifit-53afe",
+    "storage_bucket": "omnifit-53afe.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:551942366042:android:ff85b42128cbab04eac963",
+        "android_client_info": {
+          "package_name": "com.example.calorie_count_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFrGdymMWmO6Yf7NaMkwAFoOMQnojQj9k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
